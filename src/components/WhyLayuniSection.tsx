@@ -98,8 +98,8 @@ export function WhyLayuniSection({ onDiscoverClick }: WhyLayuniSectionProps) {
           <div className="max-w-[300px] mx-auto">
             <div className="relative aspect-[3/4] rounded-[42%_58%_48%_52%/44%_40%_60%_56%] overflow-hidden bg-[#FAF0F2] ring-4 ring-[#E9AFBA]/35 shadow-sm">
               <motion.img
-                src={ASSETS.editorialPortrait}
-                alt="Smiling woman applying nourishing Layuni lip balm in warm golden light"
+                src={ASSETS.whyLayuniProduct}
+                alt="Layuni signature blush-pink lip balm with gold seashell pearl charm on sculpted travertine stone"
                 referrerPolicy="no-referrer"
                 animate={{ scale: [1, 1.05, 1] }}
                 transition={{ duration: 10, repeat: Infinity, ease: 'easeInOut' }}
@@ -179,8 +179,8 @@ export function WhyLayuniSection({ onDiscoverClick }: WhyLayuniSectionProps) {
             <div className="col-span-5">
               <div className="relative aspect-[3/4] rounded-[42%_58%_48%_52%/44%_40%_60%_56%] overflow-hidden bg-[#FAF0F2] ring-4 ring-[#E9AFBA]/35 shadow-sm">
                 <motion.img
-                  src={ASSETS.editorialPortrait}
-                  alt="Smiling woman applying nourishing Layuni lip balm in warm golden light"
+                  src={ASSETS.whyLayuniProduct}
+                  alt="Layuni signature blush-pink lip balm with gold seashell pearl charm on sculpted travertine stone"
                   referrerPolicy="no-referrer"
                   animate={{ scale: [1, 1.05, 1] }}
                   transition={{ duration: 10, repeat: Infinity, ease: 'easeInOut' }}

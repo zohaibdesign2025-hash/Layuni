@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { ArrowUpRight, HeartHandshake, Quote, ChevronDown } from 'lucide-react';
+import { ArrowUpRight, HeartHandshake, ChevronDown } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
 import { ASSETS } from '../data/layuniData';
 
@@ -105,9 +105,14 @@ export function OurStorySection() {
               </div>
             </div>
 
-            <div className="pt-8 border-t border-black/8 flex items-start gap-5">
-              <div className="w-10 h-10 rounded-full border border-[#E9AFBA] bg-[#FAF0F2] flex items-center justify-center shrink-0 text-[#9F4D60]">
-                <Quote className="w-4 h-4" aria-hidden="true" />
+            <div className="pt-8 border-t border-black/8 flex items-start gap-4 sm:gap-5">
+              <div className="w-12 h-12 sm:w-14 sm:h-14 rounded-full border-2 border-[#E9AFBA] bg-[#FAF0F2] overflow-hidden shrink-0 shadow-xs">
+                <img
+                  src={ASSETS.founderDoctor}
+                  alt="Dr. Dalia Saker, Layuni Founder and Dentist"
+                  referrerPolicy="no-referrer"
+                  className="w-full h-full object-cover object-top"
+                />
               </div>
               <div>
                 <blockquote className="font-editorial-italic text-[18px] md:text-[20px] leading-relaxed text-[#1A1A1A]">

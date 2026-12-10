@@ -122,21 +122,13 @@ export function CollectionSection({
 
         <div className="px-5 sm:px-6 md:px-12 lg:px-14 py-10 md:py-16 flex flex-col justify-between bg-white">
           <div>
-            <div className="flex items-start justify-between gap-4 mb-7 md:mb-10">
+            <div className="mb-7 md:mb-10">
               <h3 className="text-[26px] md:text-[34px] leading-[1.08] font-medium text-[#1A1A1A]">
                 Everyday
                 <span className="block font-editorial-italic font-normal">
                   Essentials
                 </span>
               </h3>
-              <button
-                type="button"
-                onClick={() => onSelectProduct(firstPair[0])}
-                aria-label="Inspect Signature Balm"
-                className="w-10 h-10 rounded-full bg-[#1A1A1A] text-white flex items-center justify-center hover:bg-black/85 transition-colors cursor-pointer shrink-0"
-              >
-                <ArrowRight className="w-4 h-4" aria-hidden="true" />
-              </button>
             </div>
 
             <div className="flex overflow-x-auto no-scrollbar snap-x snap-mandatory gap-4 -mx-5 px-5 pb-2 sm:mx-0 sm:px-0 sm:pb-0 sm:grid sm:grid-cols-2 sm:gap-5 sm:overflow-visible">
@@ -165,21 +157,13 @@ export function CollectionSection({
       <div className="grid grid-cols-1 lg:grid-cols-2 items-stretch border-t border-b border-black/8">
         <div className="px-5 sm:px-6 md:px-12 lg:px-14 py-10 md:py-16 flex flex-col justify-between bg-white order-2 lg:order-1">
           <div>
-            <div className="flex items-start justify-between gap-4 mb-7 md:mb-10">
+            <div className="mb-7 md:mb-10">
               <h3 className="text-[26px] md:text-[34px] leading-[1.08] font-medium text-[#1A1A1A]">
                 Carry &amp;
                 <span className="block font-editorial-italic font-normal">
                   Keepsakes
                 </span>
               </h3>
-              <button
-                type="button"
-                onClick={() => onSelectProduct(secondPair[0])}
-                aria-label="Inspect The Mini Bag"
-                className="w-10 h-10 rounded-full bg-[#1A1A1A] text-white flex items-center justify-center hover:bg-black/85 transition-colors cursor-pointer shrink-0"
-              >
-                <ArrowRight className="w-4 h-4" aria-hidden="true" />
-              </button>
             </div>
 
             <div className="flex overflow-x-auto no-scrollbar snap-x snap-mandatory gap-4 -mx-5 px-5 pb-2 sm:mx-0 sm:px-0 sm:pb-0 sm:grid sm:grid-cols-2 sm:gap-5 sm:overflow-visible">

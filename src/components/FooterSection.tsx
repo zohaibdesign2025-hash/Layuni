@@ -87,6 +87,224 @@ function PinterestBrandLogo() {
   );
 }
 
+function PaymentMethodBadges() {
+  return (
+    <div
+      className="flex flex-wrap items-center gap-2 sm:gap-2.5"
+      aria-label="Accepted payment methods: Visa, Mastercard, Benefit, Knet, mada, JCB, and Apple Pay"
+    >
+      {/* 1. VISA */}
+      <div
+        title="Visa"
+        className="h-9 sm:h-9 px-2.5 min-w-[54px] rounded-md border border-black/10 bg-white flex items-center justify-center shadow-2xs"
+      >
+        <svg viewBox="0 0 64 24" className="w-10 h-4" aria-hidden="true">
+          <path
+            d="M27.3 4.8L22.5 19.2H18.8L23.6 4.8H27.3ZM43.5 14.1L45.4 8.8L46.5 14.1H43.5ZM47.6 19.2H51L48 4.8H44.9C44.2 4.8 43.6 5.2 43.3 5.8L37.8 19.2H41.7L42.5 17H47.2L47.6 19.2ZM38.2 14.5C38.2 10.7 32.9 10.5 32.9 8.8C32.9 8.3 33.4 7.7 34.6 7.6C35.2 7.5 36.8 7.5 38.5 8.3L39.2 5.2C38.3 4.9 37.1 4.5 35.6 4.5C31.9 4.5 29.3 6.5 29.3 9.3C29.3 11.4 31.2 12.6 32.6 13.3C34.1 14 34.6 14.5 34.6 15.1C34.6 16.1 33.4 16.5 32.3 16.5C30.4 16.5 29.3 16 28.4 15.6L27.7 18.8C28.6 19.2 30.2 19.5 31.9 19.5C35.9 19.5 38.2 17.5 38.2 14.5ZM19.9 4.8L13.9 19.2H10L7.1 7.7C6.9 7 6.8 6.7 6.2 6.4C5.2 5.9 3.6 5.4 2.2 5.1L2.3 4.8H8.6C9.4 4.8 10.1 5.3 10.3 6.2L11.8 14.2L15.7 4.8H19.9Z"
+            fill="#1434CB"
+          />
+          <path d="M5.5 4.8L9.6 6.3L8.7 4.8H5.5Z" fill="#F7B600" />
+        </svg>
+      </div>
+
+      {/* 2. Mastercard */}
+      <div
+        title="Mastercard"
+        className="h-9 sm:h-9 px-2 min-w-[54px] rounded-md border border-black/10 bg-white flex items-center justify-center shadow-2xs"
+      >
+        <svg viewBox="0 0 48 30" className="w-9 h-6" aria-hidden="true">
+          <circle cx="17.5" cy="14" r="10" fill="#EB001B" />
+          <circle cx="30.5" cy="14" r="10" fill="#F79E1B" />
+          <path
+            d="M24 6.1A10 10 0 0 1 27.5 14A10 10 0 0 1 24 21.9A10 10 0 0 1 20.5 14A10 10 0 0 1 24 6.1Z"
+            fill="#FF5F00"
+          />
+          <text
+            x="24"
+            y="28.5"
+            textAnchor="middle"
+            fontSize="5.4"
+            fontWeight="700"
+            fill="#1A1A1A"
+            fontFamily="Plus Jakarta Sans, sans-serif"
+          >
+            mastercard
+          </text>
+        </svg>
+      </div>
+
+      {/* 3. Benefit (Bahrain) */}
+      <div
+        title="BENEFIT"
+        className="h-9 sm:h-9 px-2 min-w-[54px] rounded-md border border-black/10 bg-white flex items-center justify-center shadow-2xs"
+      >
+        <svg viewBox="0 0 48 32" className="w-9 h-6" aria-hidden="true">
+          <path
+            d="M19 4.5H26.2C28.8 4.5 30.5 5.9 30.5 8.1C30.5 9.6 29.6 10.8 28.2 11.3C29.9 11.8 31 13.1 31 14.9C31 17.4 29 19 26 19H19V4.5ZM22.2 10.2H25.5C26.7 10.2 27.4 9.6 27.4 8.6C27.4 7.7 26.7 7.1 25.5 7.1H22.2V10.2ZM22.2 16.3H25.8C27.1 16.3 27.9 15.6 27.9 14.5C27.9 13.4 27.1 12.8 25.8 12.8H22.2V16.3Z"
+            fill="#E35263"
+          />
+          <text
+            x="24"
+            y="25.5"
+            textAnchor="middle"
+            fontSize="5.8"
+            fontWeight="700"
+            fill="#E35263"
+            fontFamily="Plus Jakarta Sans, sans-serif"
+          >
+            benefit
+          </text>
+        </svg>
+      </div>
+
+      {/* 4. Knet (Kuwait) */}
+      <div
+        title="KNET"
+        className="h-9 sm:h-9 px-2 min-w-[54px] rounded-md border border-black/10 bg-white flex items-center justify-center shadow-2xs"
+      >
+        <svg viewBox="0 0 50 32" className="w-9 h-6" aria-hidden="true">
+          <rect x="6" y="4" width="38" height="24" rx="2" fill="#0055A5" />
+          <rect x="9" y="10.5" width="32" height="9" rx="1" fill="#FFD100" />
+          <text
+            x="25"
+            y="9"
+            textAnchor="middle"
+            fontSize="4.6"
+            fontWeight="700"
+            fill="#FFFFFF"
+            fontFamily="Plus Jakarta Sans, sans-serif"
+          >
+            كي نت
+          </text>
+          <text
+            x="25"
+            y="17.2"
+            textAnchor="middle"
+            fontSize="7.4"
+            fontWeight="800"
+            fill="#0055A5"
+            fontFamily="Plus Jakarta Sans, sans-serif"
+          >
+            K
+          </text>
+          <text
+            x="25"
+            y="25.5"
+            textAnchor="middle"
+            fontSize="5.2"
+            fontWeight="700"
+            fill="#FFFFFF"
+            fontFamily="Plus Jakarta Sans, sans-serif"
+          >
+            net
+          </text>
+        </svg>
+      </div>
+
+      {/* 5. mada (Saudi Arabia) */}
+      <div
+        title="mada"
+        className="h-9 sm:h-9 px-2.5 min-w-[58px] rounded-md border border-black/10 bg-white flex items-center justify-center shadow-2xs"
+      >
+        <svg viewBox="0 0 64 28" className="w-11 h-5" aria-hidden="true">
+          <rect x="2" y="4" width="22" height="8" rx="1" fill="#009FE3" />
+          <rect x="2" y="15" width="22" height="8" rx="1" fill="#82BC00" />
+          <text
+            x="28"
+            y="11.5"
+            fontSize="7.5"
+            fontWeight="700"
+            fill="#3B3A39"
+            fontFamily="Plus Jakarta Sans, sans-serif"
+          >
+            مدى
+          </text>
+          <text
+            x="28"
+            y="22.5"
+            fontSize="9.5"
+            fontWeight="700"
+            fill="#3B3A39"
+            fontFamily="Plus Jakarta Sans, sans-serif"
+          >
+            mada
+          </text>
+        </svg>
+      </div>
+
+      {/* 6. JCB */}
+      <div
+        title="JCB"
+        className="h-9 sm:h-9 px-2 min-w-[54px] rounded-md border border-black/10 bg-white flex items-center justify-center shadow-2xs"
+      >
+        <svg viewBox="0 0 46 30" className="w-8 h-6" aria-hidden="true">
+          <rect x="3" y="3" width="12.5" height="24" rx="4" fill="#0E4C96" />
+          <rect x="16.8" y="3" width="12.5" height="24" rx="4" fill="#E4002B" />
+          <rect x="30.6" y="3" width="12.5" height="24" rx="4" fill="#007940" />
+          <text
+            x="9.2"
+            y="18.5"
+            textAnchor="middle"
+            fontSize="9"
+            fontWeight="800"
+            fill="#FFFFFF"
+            fontFamily="Plus Jakarta Sans, sans-serif"
+          >
+            J
+          </text>
+          <text
+            x="23"
+            y="18.5"
+            textAnchor="middle"
+            fontSize="9"
+            fontWeight="800"
+            fill="#FFFFFF"
+            fontFamily="Plus Jakarta Sans, sans-serif"
+          >
+            C
+          </text>
+          <text
+            x="36.8"
+            y="18.5"
+            textAnchor="middle"
+            fontSize="9"
+            fontWeight="800"
+            fill="#FFFFFF"
+            fontFamily="Plus Jakarta Sans, sans-serif"
+          >
+            B
+          </text>
+        </svg>
+      </div>
+
+      {/* 7. Apple Pay */}
+      <div
+        title="Apple Pay"
+        className="h-9 sm:h-9 px-2.5 min-w-[58px] rounded-md border border-black/10 bg-white flex items-center justify-center shadow-2xs"
+      >
+        <svg viewBox="0 0 64 26" className="w-11 h-5" aria-hidden="true">
+          <path
+            d="M14.3 9.1C15.1 8.1 15.6 6.8 15.5 5.4C14.3 5.5 12.9 6.2 12.1 7.2C11.4 8 10.7 9.4 10.9 10.7C12.2 10.8 13.5 10.1 14.3 9.1ZM15.5 11.1C13.7 11 12.1 12.1 11.2 12.1C10.3 12.1 9 11.1 7.6 11.2C5.7 11.2 4 12.3 3.1 13.9C1.1 17.3 2.6 22.3 4.5 25C5.4 26.3 6.5 27.8 8 27.7C9.4 27.7 9.9 26.8 11.6 26.8C13.3 26.8 13.8 27.7 15.3 27.7C16.8 27.7 17.8 26.3 18.7 25C19.8 23.4 20.2 21.9 20.2 21.8C20.2 21.8 17.3 20.7 17.3 17.3C17.3 14.5 19.6 13.1 19.7 13C18.4 11.1 16.4 11.1 15.5 11.1Z"
+            transform="scale(0.75) translate(2 -2)"
+            fill="#111111"
+          />
+          <text
+            x="23"
+            y="18.2"
+            fontSize="13.5"
+            fontWeight="600"
+            letterSpacing="-0.3"
+            fill="#111111"
+            fontFamily="-apple-system, BlinkMacSystemFont, Plus Jakarta Sans, sans-serif"
+          >
+            Pay
+          </text>
+        </svg>
+      </div>
+    </div>
+  );
+}
+
 const SOCIAL_CHANNELS = [
   {
     id: 'instagram',
@@ -372,15 +590,8 @@ export function FooterSection() {
               </p>
             </div>
 
-            <div className="flex flex-col items-start lg:items-end gap-3">
-              <div className="flex items-center">
-                <img
-                  src={ASSETS.paymentMethods}
-                  alt="Accepted payment methods: Visa, Mastercard, Benefit, Knet, mada, JCB, and Apple Pay"
-                  referrerPolicy="no-referrer"
-                  className="h-8 sm:h-9 md:h-10 w-auto object-contain max-w-full"
-                />
-              </div>
+            <div className="flex flex-col items-start lg:items-end gap-3.5">
+              <PaymentMethodBadges />
 
               <p className="text-[12px] font-medium text-[#1A1A1A]">
                 Powered by Fabric

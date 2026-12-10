@@ -48,6 +48,7 @@ export const ASSETS = {
   heroSlide2: '/src/assets/images/layuni_hero_slide_2_1796926884061.jpg',
   heroSlide3: '/src/assets/images/layuni_hero_slide_3_1796926884710.jpg',
   editorialPortrait: '/src/assets/images/layuni_editorial_portrait_1796926069979.jpg',
+  whyLayuniProduct: '/src/assets/images/layuni_why_product_1796930291319.jpg',
   productBalm: '/src/assets/images/layuni_product_balm_branded_1796926884730.jpg',
   productBox: '/src/assets/images/layuni_product_box_1796926070346.jpg',
   productMiniBag: '/src/assets/images/layuni_product_minibag_1796926071425.jpg',
@@ -57,6 +58,7 @@ export const ASSETS = {
   lipsAfter: '/src/assets/images/layuni_lips_after_1796926683196.jpg',
   paymentMethods: '/assets/aistudio/image_a8e83fdc.png',
   heroVideo: '/assets/aistudio/hero_ad26e16a.mp4',
+  founderDoctor: '/assets/aistudio/742977223_18602590177015467_1564844685874097884_n_3dc49eb0.jpg',
 };
 
 export const HERO_SLIDES = [
