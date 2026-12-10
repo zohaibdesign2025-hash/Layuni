@@ -1,0 +1,6 @@
+{
+  "name": "Layuni — Nourishing Lip Care Crafted in Bahrain",
+  "description": "Softer, more nourished lips in just 30 minutes. Created by dentist and mother Dr. Dalia Saker for the Middle East climate and every generation of smile.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
