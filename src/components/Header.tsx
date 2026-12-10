@@ -16,6 +16,7 @@ import { LayuniLogo } from './LayuniLogo';
 
 interface HeaderProps {
   cartCount: number;
+  forceDark?: boolean;
   onOpenCart: () => void;
   onOpenSearch: () => void;
   onOpenAccount: () => void;
@@ -31,6 +32,7 @@ const NAV_LINKS = [
 
 export function Header({
   cartCount,
+  forceDark = false,
   onOpenCart,
   onOpenSearch,
   onOpenAccount,
@@ -44,8 +46,10 @@ export function Header({
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
 
+  const useDarkTone = scrolled || forceDark;
+
   const iconBtnClass = `inline-flex items-center justify-center w-9 h-9 rounded-full transition-all duration-200 cursor-pointer hover:scale-105 ${
-    scrolled
+    useDarkTone
       ? 'text-[#1A1A1A] hover:bg-[#FAF0F2] hover:text-[#9F4D60]'
       : 'text-white hover:bg-white/15'
   }`;
@@ -53,7 +57,7 @@ export function Header({
   return (
     <header
       className={`fixed top-0 left-0 right-0 z-40 transition-colors duration-300 ${
-        scrolled
+        useDarkTone
           ? 'bg-white/95 backdrop-blur-md border-b border-black/8 text-[#1A1A1A]'
           : 'bg-gradient-to-b from-black/45 to-transparent text-white'
       }`}
@@ -65,7 +69,7 @@ export function Header({
           aria-label="Layuni home"
           className="whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-current rounded-sm"
         >
-          <LayuniLogo variant={scrolled ? 'dark' : 'light'} />
+          <LayuniLogo variant={useDarkTone ? 'dark' : 'light'} />
         </a>
 
         {/* Zone 2: 5 concise single-line navigation links with modern icons */}
@@ -116,7 +120,7 @@ export function Header({
             type="button"
             onClick={onOpenCart}
             className={`ml-0.5 inline-flex items-center gap-1.5 sm:gap-2 px-3 sm:px-4 py-1.5 sm:py-2 rounded-full text-[11px] sm:text-[12px] font-medium tracking-wider uppercase whitespace-nowrap shrink-0 transition-all duration-200 cursor-pointer hover:scale-[1.02] ${
-              scrolled
+              useDarkTone
                 ? 'bg-[#1A1A1A] text-white hover:bg-[#E9AFBA] hover:text-[#1A1A1A]'
                 : 'bg-white text-[#1A1A1A] hover:bg-[#FAF0F2]'
             }`}

@@ -3,8 +3,10 @@ import { Columns2, LayoutGrid } from 'lucide-react';
 import { Product } from './data/layuniData';
 import { Header } from './components/Header';
 import { HeroSection } from './components/HeroSection';
+import { HeroSectionOption2 } from './components/HeroSectionOption2';
 import { AsSeenOnSection } from './components/AsSeenOnSection';
 import { WhyLayuniSection } from './components/WhyLayuniSection';
+import { WhyLayuniSectionOption2 } from './components/WhyLayuniSectionOption2';
 import { CollectionSection, CollectionVariant } from './components/CollectionSection';
 import { OurStorySection } from './components/OurStorySection';
 import { BeforeAfterSection } from './components/BeforeAfterSection';
@@ -106,20 +108,31 @@ export default function App() {
     <div className="min-h-screen bg-white text-[#1A1A1A] flex flex-col">
       <Header
         cartCount={totalCount}
+        forceDark={siteOption === '02'}
         onOpenCart={() => setCartOpen(true)}
         onOpenSearch={() => setSearchOpen(true)}
         onOpenAccount={() => setAccountOpen(true)}
       />
 
       <main className="flex-1">
-        {/* 1. Full-Bleed Hero */}
-        <HeroSection onExploreClick={() => scrollToSection('collection')} />
+        {/* 1. Hero Section (Option 01 Full-Bleed vs Option 02 Sculpted Editorial White) */}
+        {siteOption === '01' ? (
+          <HeroSection onExploreClick={() => scrollToSection('collection')} />
+        ) : (
+          <HeroSectionOption2 onExploreClick={() => scrollToSection('collection')} />
+        )}
 
         {/* 2. As Seen In & Layuni Awards Strip */}
         <AsSeenOnSection />
 
-        {/* 3. Intro for SEO / Why Layuni */}
-        <WhyLayuniSection onDiscoverClick={() => scrollToSection('collection')} />
+        {/* 3. Intro for SEO / Why Layuni (Option 01 Floating vs Option 02 50/50 Split) */}
+        {siteOption === '01' ? (
+          <WhyLayuniSection onDiscoverClick={() => scrollToSection('collection')} />
+        ) : (
+          <WhyLayuniSectionOption2
+            onSelectBalm={(product) => setSelectedProduct(product)}
+          />
+        )}
 
         {/* 4. Our Collection (Option 01 Split Showcase vs Option 02 Simple 4-Box Row) */}
         <CollectionSection
