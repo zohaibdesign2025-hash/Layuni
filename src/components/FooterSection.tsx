@@ -1,20 +1,23 @@
-import { useState, FormEvent } from 'react';
+import { useState, useId, FormEvent } from 'react';
 import { Check, Plus, Minus } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
 import { ASSETS } from '../data/layuniData';
 import { LayuniLogo } from './LayuniLogo';
 
 function InstagramBrandLogo() {
+  const gradId = useId();
   return (
     <svg viewBox="0 0 24 24" className="w-5 h-5" aria-hidden="true">
       <defs>
-        <linearGradient id="ig-brand-grad" x1="0%" y1="100%" x2="100%" y2="0%">
-          <stop offset="0%" stopColor="#FD5949" />
-          <stop offset="50%" stopColor="#D6249F" />
-          <stop offset="100%" stopColor="#285AEB" />
-        </linearGradient>
+        <radialGradient id={gradId} cx="30%" cy="107%" r="150%">
+          <stop offset="0%" stopColor="#fdf497" />
+          <stop offset="5%" stopColor="#fdf497" />
+          <stop offset="45%" stopColor="#fd5949" />
+          <stop offset="60%" stopColor="#d6249f" />
+          <stop offset="90%" stopColor="#285AEB" />
+        </radialGradient>
       </defs>
-      <rect width="24" height="24" rx="6" fill="url(#ig-brand-grad)" />
+      <rect width="24" height="24" rx="6" fill={`url(#${gradId})`} />
       <rect
         x="4.5"
         y="4.5"
@@ -23,7 +26,7 @@ function InstagramBrandLogo() {
         rx="4.2"
         fill="none"
         stroke="#FFFFFF"
-        strokeWidth="1.7"
+        strokeWidth="1.75"
       />
       <circle
         cx="12"
@@ -31,9 +34,9 @@ function InstagramBrandLogo() {
         r="3.5"
         fill="none"
         stroke="#FFFFFF"
-        strokeWidth="1.7"
+        strokeWidth="1.75"
       />
-      <circle cx="16.6" cy="7.4" r="1.1" fill="#FFFFFF" />
+      <circle cx="16.6" cy="7.4" r="1.15" fill="#FFFFFF" />
     </svg>
   );
 }
