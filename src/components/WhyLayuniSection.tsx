@@ -95,11 +95,11 @@ export function WhyLayuniSection({ onDiscoverClick }: WhyLayuniSectionProps) {
 
         {/* Mobile Layout: Compact Portrait + Horizontal Snap Scroller */}
         <div className="mt-10 md:hidden">
-          <div className="max-w-[300px] mx-auto">
-            <div className="relative aspect-[3/4] rounded-[42%_58%_48%_52%/44%_40%_60%_56%] overflow-hidden bg-[#FAF0F2] ring-4 ring-[#E9AFBA]/35 shadow-sm">
+          <div className="max-w-[320px] mx-auto">
+            <div className="relative aspect-[5/4] rounded-[42%_58%_48%_52%/44%_40%_60%_56%] overflow-hidden bg-[#FAF0F2] ring-4 ring-[#E9AFBA]/35 shadow-sm">
               <motion.img
                 src={ASSETS.whyLayuniProduct}
-                alt="Layuni signature blush-pink lip balm with gold seashell pearl charm on sculpted travertine stone"
+                alt="Layuni signature pink lip balm collection with collectible gold charms displayed on soft blush fabric"
                 referrerPolicy="no-referrer"
                 animate={{ scale: [1, 1.05, 1] }}
                 transition={{ duration: 10, repeat: Infinity, ease: 'easeInOut' }}
@@ -177,10 +177,10 @@ export function WhyLayuniSection({ onDiscoverClick }: WhyLayuniSectionProps) {
 
             {/* Central Organic Rounded Portrait */}
             <div className="col-span-5">
-              <div className="relative aspect-[3/4] rounded-[42%_58%_48%_52%/44%_40%_60%_56%] overflow-hidden bg-[#FAF0F2] ring-4 ring-[#E9AFBA]/35 shadow-sm">
+              <div className="relative aspect-[6/5] rounded-[42%_58%_48%_52%/44%_40%_60%_56%] overflow-hidden bg-[#FAF0F2] ring-4 ring-[#E9AFBA]/35 shadow-sm">
                 <motion.img
                   src={ASSETS.whyLayuniProduct}
-                  alt="Layuni signature blush-pink lip balm with gold seashell pearl charm on sculpted travertine stone"
+                  alt="Layuni signature pink lip balm collection with collectible gold charms displayed on soft blush fabric"
                   referrerPolicy="no-referrer"
                   animate={{ scale: [1, 1.05, 1] }}
                   transition={{ duration: 10, repeat: Infinity, ease: 'easeInOut' }}

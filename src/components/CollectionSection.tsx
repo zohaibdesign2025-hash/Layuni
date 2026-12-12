@@ -74,10 +74,10 @@ function ProductCard({
         </p>
         <button
           type="button"
-          onClick={onSelect}
-          className="mt-3 inline-flex items-center gap-1.5 text-[11px] font-semibold tracking-[0.12em] uppercase text-[#1A1A1A] hover:opacity-70 transition-opacity cursor-pointer"
+          onClick={onAdd}
+          className="mt-3 inline-flex items-center gap-1.5 text-[11px] font-semibold tracking-[0.12em] uppercase text-[#1A1A1A] hover:text-[#9F4D60] transition-colors cursor-pointer"
         >
-          <span>Shop Now</span>
+          <span>Add to Bag</span>
           <ArrowRight className="w-3 h-3" aria-hidden="true" />
         </button>
       </div>
@@ -146,10 +146,10 @@ function SimpleRowProductBox({
 
         <button
           type="button"
-          onClick={onSelect}
+          onClick={onAdd}
           className="mt-4 inline-flex items-center justify-center gap-1.5 px-6 py-2 rounded-full border border-[#E9AFBA] bg-white text-[11px] font-semibold tracking-[0.14em] uppercase text-[#1A1A1A] hover:bg-[#E9AFBA] hover:border-[#E9AFBA] transition-colors cursor-pointer"
         >
-          <span>Shop Now</span>
+          <span>Add to Bag</span>
         </button>
       </div>
     </article>
@@ -189,7 +189,7 @@ export function CollectionSection({
             <div className="relative min-h-[260px] sm:min-h-[360px] lg:min-h-[600px] overflow-hidden bg-[#EFECE7]">
               <motion.img
                 src={ASSETS.editorialPortrait}
-                alt="Layuni signature lip care daily application"
+                alt="Mother gently applying Layuni lip balm to her daughter holding The Layuni Bear"
                 referrerPolicy="no-referrer"
                 animate={{ scale: [1.01, 1.06, 1.01] }}
                 transition={{ duration: 12, repeat: Infinity, ease: 'easeInOut' }}

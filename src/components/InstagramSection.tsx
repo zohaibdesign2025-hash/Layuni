@@ -4,10 +4,14 @@ import { motion } from 'motion/react';
 import { INSTAGRAM_POSTS, InstagramPost, PRODUCTS, Product } from '../data/layuniData';
 
 interface InstagramSectionProps {
+  variant?: '01' | '02';
   onSelectProduct: (product: Product) => void;
 }
 
-export function InstagramSection({ onSelectProduct }: InstagramSectionProps) {
+export function InstagramSection({
+  variant = '01',
+  onSelectProduct,
+}: InstagramSectionProps) {
   const [activePost, setActivePost] = useState<InstagramPost | null>(null);
 
   const centerPost = INSTAGRAM_POSTS[0];
@@ -23,17 +27,68 @@ export function InstagramSection({ onSelectProduct }: InstagramSectionProps) {
   return (
     <section
       id="instagram"
-      className="bg-white py-14 md:py-28 overflow-hidden"
+      className="bg-white py-14 md:py-24 overflow-hidden"
     >
       <div className="max-w-[1380px] mx-auto px-5 sm:px-6 md:px-10">
-        {/* Centered Header matching TrueKind "CONNECT WITH US" */}
-        <div className="text-center mb-8 md:mb-14">
-          <h2 className="text-[clamp(1.75rem,3vw,2.6rem)] leading-[1.06] font-semibold uppercase tracking-[-0.02em] text-[#1A1A1A]">
-            CONNECT
-            <br />
-            WITH US
-          </h2>
-        </div>
+        {variant === '02' ? (
+          <>
+            {/* Option 02 Header: Horizontal Editorial Header + Follow CTA */}
+            <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-5 mb-8 md:mb-10">
+              <div>
+                <p className="text-[11px] font-semibold tracking-[0.18em] uppercase text-[#9F4D60] mb-2">
+                  @layuni.bh · on instagram
+                </p>
+                <h2 className="text-[clamp(1.75rem,3vw,2.6rem)] leading-[1.06] font-semibold uppercase tracking-[-0.02em] text-[#1A1A1A]">
+                  CONNECT{' '}
+                  <span className="font-editorial-italic font-normal lowercase">
+                    with us
+                  </span>
+                </h2>
+              </div>
+
+              <button
+                type="button"
+                onClick={() => setActivePost(centerPost)}
+                className="self-start sm:self-end inline-flex items-center gap-2.5 px-6 py-2.5 rounded-full border border-[#E9AFBA] bg-[#FAF0F2] text-[11px] font-semibold tracking-[0.16em] uppercase text-[#1A1A1A] hover:bg-[#E9AFBA] transition-colors cursor-pointer whitespace-nowrap"
+              >
+                <Instagram className="w-3.5 h-3.5" aria-hidden="true" />
+                <span>@layuni.bh</span>
+              </button>
+            </div>
+
+            {/* Option 02: Single Horizontal Row of 5 Instagram Cards */}
+            <div className="flex overflow-x-auto no-scrollbar snap-x snap-mandatory gap-4 -mx-5 px-5 pb-2 md:mx-0 md:px-0 md:pb-0 md:grid md:grid-cols-5 md:gap-5 md:overflow-visible">
+              {INSTAGRAM_POSTS.map((post) => (
+                <button
+                  key={post.id}
+                  type="button"
+                  onClick={() => setActivePost(post)}
+                  className="group relative w-[64vw] max-w-[240px] md:w-auto md:max-w-none aspect-square shrink-0 snap-center rounded-2xl overflow-hidden bg-[#FAF0F2] border border-[#E9AFBA]/45 shadow-xs hover:shadow-md transition-all duration-200 cursor-pointer text-left"
+                >
+                  <img
+                    src={post.image}
+                    alt={post.caption}
+                    referrerPolicy="no-referrer"
+                    className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                  />
+                  <div className="absolute inset-x-0 bottom-0 p-3 bg-gradient-to-t from-black/65 via-black/25 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-200 flex items-center justify-between text-white text-[11px]">
+                    <span className="font-medium truncate">{post.handle}</span>
+                    <span className="tabular-nums shrink-0">{post.likes} likes</span>
+                  </div>
+                </button>
+              ))}
+            </div>
+          </>
+        ) : (
+          <>
+            {/* Option 01 Centered Header matching TrueKind "CONNECT WITH US" */}
+            <div className="text-center mb-8 md:mb-14">
+              <h2 className="text-[clamp(1.75rem,3vw,2.6rem)] leading-[1.06] font-semibold uppercase tracking-[-0.02em] text-[#1A1A1A]">
+                CONNECT
+                <br />
+                WITH US
+              </h2>
+            </div>
 
         {/* Mobile Layout: Featured Hero Square + Horizontal Snap Scroller */}
         <div className="md:hidden">
@@ -211,6 +266,8 @@ export function InstagramSection({ onSelectProduct }: InstagramSectionProps) {
             </motion.button>
           </div>
         </div>
+        </>
+        )}
       </div>
 
       {/* Interactive Instagram Post Preview Lightbox */}

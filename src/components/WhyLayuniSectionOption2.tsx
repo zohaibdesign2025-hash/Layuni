@@ -50,13 +50,13 @@ export function WhyLayuniSectionOption2({
             type="button"
             onClick={() => onSelectBalm(signatureBalm)}
             aria-label="Inspect The Signature Balm"
-            className="group relative w-36 sm:w-44 aspect-[3/4] rounded-xl overflow-hidden bg-white border border-[#E9AFBA]/50 shadow-[0_14px_34px_rgba(233,175,186,0.16)] cursor-pointer transition-transform duration-300 hover:-translate-y-1"
+            className="group relative w-40 sm:w-48 aspect-[4/5] rounded-2xl overflow-hidden shadow-[0_14px_34px_rgba(233,175,186,0.22)] cursor-pointer transition-transform duration-300 hover:-translate-y-1"
           >
             <img
-              src={ASSETS.whyLayuniProduct}
-              alt="Layuni signature blush-pink lip balm with gold seashell charm on travertine stone"
+              src={ASSETS.whyLayuniProductOption2}
+              alt="Layuni signature blush-pink lip balm tube with daisy charm and gold clasp on soft pink fabric"
               referrerPolicy="no-referrer"
-              className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+              className="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
             />
           </button>
 
@@ -70,7 +70,7 @@ export function WhyLayuniSectionOption2({
         <div className="relative min-h-[360px] sm:min-h-[440px] lg:min-h-[600px] overflow-hidden bg-[#EFECE7]">
           <motion.img
             src={ASSETS.editorialPortrait}
-            alt="Luminous hydrated lips after applying Layuni lip balm in warm sunlight"
+            alt="Mother gently applying Layuni lip balm to her daughter holding The Layuni Bear"
             referrerPolicy="no-referrer"
             animate={{ scale: [1.01, 1.05, 1.01] }}
             transition={{ duration: 12, repeat: Infinity, ease: 'easeInOut' }}

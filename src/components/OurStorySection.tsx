@@ -66,7 +66,7 @@ export function OurStorySection() {
             >
               <motion.img
                 src={ASSETS.productBalm}
-                alt="Layuni Signature Lip Balm tube with gold seashell pearl charm"
+                alt="Layuni Signature Lip Balm matte blush tube beside its matching Layuni box"
                 referrerPolicy="no-referrer"
                 animate={{
                   y: [0, -10, 0],

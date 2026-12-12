@@ -16,7 +16,6 @@ import { LayuniLogo } from './LayuniLogo';
 
 interface HeaderProps {
   cartCount: number;
-  forceDark?: boolean;
   onOpenCart: () => void;
   onOpenSearch: () => void;
   onOpenAccount: () => void;
@@ -32,7 +31,6 @@ const NAV_LINKS = [
 
 export function Header({
   cartCount,
-  forceDark = false,
   onOpenCart,
   onOpenSearch,
   onOpenAccount,
@@ -46,20 +44,13 @@ export function Header({
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
 
-  const useDarkTone = scrolled || forceDark;
-
-  const iconBtnClass = `inline-flex items-center justify-center w-9 h-9 rounded-full transition-all duration-200 cursor-pointer hover:scale-105 ${
-    useDarkTone
-      ? 'text-[#1A1A1A] hover:bg-[#FAF0F2] hover:text-[#9F4D60]'
-      : 'text-white hover:bg-white/15'
-  }`;
+  const iconBtnClass =
+    'inline-flex items-center justify-center w-9 h-9 rounded-full text-[#1A1A1A] hover:bg-white/45 transition-all duration-200 cursor-pointer hover:scale-105';
 
   return (
     <header
-      className={`fixed top-0 left-0 right-0 z-40 transition-colors duration-300 ${
-        useDarkTone
-          ? 'bg-white/95 backdrop-blur-md border-b border-black/8 text-[#1A1A1A]'
-          : 'bg-gradient-to-b from-black/45 to-transparent text-white'
+      className={`fixed top-0 left-0 right-0 z-40 transition-all duration-300 bg-[#E9AFBA]/95 backdrop-blur-md border-b border-[#9F4D60]/20 text-[#1A1A1A] ${
+        scrolled ? 'shadow-sm' : ''
       }`}
     >
       <div className="max-w-[1380px] mx-auto px-4 sm:px-6 md:px-10 h-16 flex items-center justify-between gap-3 md:gap-8">
@@ -67,9 +58,9 @@ export function Header({
         <a
           href="#top"
           aria-label="Layuni home"
-          className="whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-current rounded-sm"
+          className="whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1A1A1A] rounded-sm"
         >
-          <LayuniLogo variant={useDarkTone ? 'dark' : 'light'} />
+          <LayuniLogo variant="dark" />
         </a>
 
         {/* Zone 2: 5 concise single-line navigation links with modern icons */}
@@ -86,7 +77,7 @@ export function Header({
                 className="group inline-flex items-center gap-1.5 whitespace-nowrap shrink-0 hover:opacity-75 transition-opacity underline-offset-4 hover:underline"
               >
                 <Icon
-                  className="w-3.5 h-3.5 opacity-80 transition-transform duration-200 group-hover:-translate-y-0.5"
+                  className="w-3.5 h-3.5 opacity-85 transition-transform duration-200 group-hover:-translate-y-0.5"
                   strokeWidth={1.75}
                   aria-hidden="true"
                 />
@@ -119,11 +110,7 @@ export function Header({
           <button
             type="button"
             onClick={onOpenCart}
-            className={`ml-0.5 inline-flex items-center gap-1.5 sm:gap-2 px-3 sm:px-4 py-1.5 sm:py-2 rounded-full text-[11px] sm:text-[12px] font-medium tracking-wider uppercase whitespace-nowrap shrink-0 transition-all duration-200 cursor-pointer hover:scale-[1.02] ${
-              useDarkTone
-                ? 'bg-[#1A1A1A] text-white hover:bg-[#E9AFBA] hover:text-[#1A1A1A]'
-                : 'bg-white text-[#1A1A1A] hover:bg-[#FAF0F2]'
-            }`}
+            className="ml-0.5 inline-flex items-center gap-1.5 sm:gap-2 px-3 sm:px-4 py-1.5 sm:py-2 rounded-full text-[11px] sm:text-[12px] font-medium tracking-wider uppercase whitespace-nowrap shrink-0 transition-all duration-200 cursor-pointer hover:scale-[1.02] bg-[#1A1A1A] text-white hover:bg-white hover:text-[#1A1A1A]"
             aria-label={`Open shopping bag with ${cartCount} items`}
           >
             <ShoppingBag className="w-3.5 h-3.5" strokeWidth={1.85} aria-hidden="true" />
@@ -134,7 +121,7 @@ export function Header({
           <button
             type="button"
             onClick={() => setMobileMenuOpen((prev) => !prev)}
-            className="lg:hidden inline-flex items-center justify-center w-9 h-9 rounded-full hover:bg-black/10 transition-colors cursor-pointer"
+            className="lg:hidden inline-flex items-center justify-center w-9 h-9 rounded-full hover:bg-white/45 transition-colors cursor-pointer"
             aria-label={mobileMenuOpen ? 'Close navigation menu' : 'Open navigation menu'}
             aria-expanded={mobileMenuOpen}
           >
@@ -151,7 +138,7 @@ export function Header({
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -8 }}
             transition={{ duration: 0.2, ease: [0.16, 1, 0.3, 1] }}
-            className="lg:hidden bg-white text-[#1A1A1A] border-t border-black/10 px-6 py-5 shadow-lg"
+            className="lg:hidden bg-[#E9AFBA] text-[#1A1A1A] border-t border-[#9F4D60]/25 px-6 py-5 shadow-lg"
           >
             <nav className="flex flex-col gap-3" aria-label="Mobile navigation">
               {NAV_LINKS.map((link) => {
@@ -161,9 +148,9 @@ export function Header({
                     key={link.href}
                     href={link.href}
                     onClick={() => setMobileMenuOpen(false)}
-                    className="py-2 text-sm font-medium border-b border-black/5 last:border-b-0 inline-flex items-center gap-2.5"
+                    className="py-2 text-sm font-medium border-b border-[#1A1A1A]/12 last:border-b-0 inline-flex items-center gap-2.5"
                   >
-                    <Icon className="w-4 h-4 text-[#9F4D60]" strokeWidth={1.75} aria-hidden="true" />
+                    <Icon className="w-4 h-4 text-[#1A1A1A]" strokeWidth={1.75} aria-hidden="true" />
                     <span>{link.label}</span>
                   </a>
                 );

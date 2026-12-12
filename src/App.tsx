@@ -108,7 +108,6 @@ export default function App() {
     <div className="min-h-screen bg-white text-[#1A1A1A] flex flex-col">
       <Header
         cartCount={totalCount}
-        forceDark={siteOption === '02'}
         onOpenCart={() => setCartOpen(true)}
         onOpenSearch={() => setSearchOpen(true)}
         onOpenAccount={() => setAccountOpen(true)}
@@ -153,8 +152,11 @@ export default function App() {
         {/* 8. FAQ Accordion */}
         <FaqSection />
 
-        {/* 9. Instagram Feed Staggered Collage */}
-        <InstagramSection onSelectProduct={(product) => setSelectedProduct(product)} />
+        {/* 9. Instagram Feed (Option 01 Staggered Collage vs Option 02 Horizontal Row) */}
+        <InstagramSection
+          variant={siteOption}
+          onSelectProduct={(product) => setSelectedProduct(product)}
+        />
       </main>
 
       {/* 10. Angled Product Backdrop + Dark Newsletter Box + Minimalist Footer */}
